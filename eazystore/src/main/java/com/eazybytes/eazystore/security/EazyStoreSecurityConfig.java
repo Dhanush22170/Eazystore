@@ -83,7 +83,8 @@ public class EazyStoreSecurityConfig {
         CorsConfiguration config = new CorsConfiguration();
         config.setAllowedOrigins(Arrays.asList(
     "http://localhost:5173",
-    "https://eazystore-one.vercel.app"
+    "https://eazystore-one.vercel.app",
+    "https://eazystore-git-main-dhanush22170s-projects.vercel.app"
 ));
         config.setAllowedMethods(Collections.singletonList("*"));
         config.setAllowedHeaders(Collections.singletonList("*"));
